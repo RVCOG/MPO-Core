@@ -1,0 +1,12 @@
+@theme inline {
+  --color-primary: #262223;
+  --color-secondary: #6E6F71;
+  --color-accent: #1A83C2;
+  --color-accent-2: #159750;
+  --color-accent-3: #E85D3B;
+  --color-accent-4: #C5CDC5;
+  --color-background: #FCFBF8;
+  --color-text: #161616;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}

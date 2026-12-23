@@ -1,0 +1,12 @@
+:root {
+  --color-primary: #262223; /* Primary */
+  --color-secondary: #6E6F71; /* Secondary */
+  --color-accent: #1A83C2; /* Accent */
+  --color-accent-2: #159750; /* Accent 2 */
+  --color-accent-3: #E85D3B; /* Accent 3 */
+  --color-accent-4: #C5CDC5; /* Accent 4 */
+  --color-background: #FCFBF8; /* Background */
+  --color-text: #161616; /* Text */
+  --font-heading: "Playfair Display";
+  --font-body: "Inter";
+}

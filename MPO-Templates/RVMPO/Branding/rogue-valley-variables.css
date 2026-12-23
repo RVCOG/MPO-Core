@@ -1,0 +1,8 @@
+:root {
+  --color-primary: #2B3A67; /* Primary */
+  --color-secondary: #E4572E; /* Secondary */
+  --color-background: #FCFBF8; /* Background */
+  --color-text: #161616; /* Text */
+  --font-heading: "Playfair Display";
+  --font-body: "Inter";
+}

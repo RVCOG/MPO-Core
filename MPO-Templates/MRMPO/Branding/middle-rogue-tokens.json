@@ -1,0 +1,49 @@
+{
+  "name": "Middle Rogue",
+  "color": {
+    "primary": {
+      "value": "#262223",
+      "hsl": "hsl(345 6% 14%)",
+      "role": "Primary"
+    },
+    "secondary": {
+      "value": "#6E6F71",
+      "hsl": "hsl(220 1% 44%)",
+      "role": "Secondary"
+    },
+    "accent": {
+      "value": "#1A83C2",
+      "hsl": "hsl(203 76% 43%)",
+      "role": "Accent"
+    },
+    "accent-2": {
+      "value": "#159750",
+      "hsl": "hsl(147 76% 34%)",
+      "role": "Accent 2"
+    },
+    "accent-3": {
+      "value": "#E85D3B",
+      "hsl": "hsl(12 79% 57%)",
+      "role": "Accent 3"
+    },
+    "accent-4": {
+      "value": "#C5CDC5",
+      "hsl": "hsl(120 7% 79%)",
+      "role": "Accent 4"
+    },
+    "background": {
+      "value": "#FCFBF8",
+      "hsl": "hsl(45 40% 98%)",
+      "role": "Background"
+    },
+    "text": {
+      "value": "#161616",
+      "hsl": "hsl(0 0% 9%)",
+      "role": "Text"
+    }
+  },
+  "font": {
+    "heading": "Playfair Display",
+    "body": "Inter"
+  }
+}

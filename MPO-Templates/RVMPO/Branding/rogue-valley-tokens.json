@@ -1,0 +1,29 @@
+{
+  "name": "Rogue Valley",
+  "color": {
+    "primary": {
+      "value": "#2B3A67",
+      "hsl": "hsl(225 41% 29%)",
+      "role": "Primary"
+    },
+    "secondary": {
+      "value": "#E4572E",
+      "hsl": "hsl(14 77% 54%)",
+      "role": "Secondary"
+    },
+    "background": {
+      "value": "#FCFBF8",
+      "hsl": "hsl(45 40% 98%)",
+      "role": "Background"
+    },
+    "text": {
+      "value": "#161616",
+      "hsl": "hsl(0 0% 9%)",
+      "role": "Text"
+    }
+  },
+  "font": {
+    "heading": "Playfair Display",
+    "body": "Inter"
+  }
+}

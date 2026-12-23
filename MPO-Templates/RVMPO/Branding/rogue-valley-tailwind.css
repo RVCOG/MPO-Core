@@ -1,0 +1,8 @@
+@theme inline {
+  --color-primary: #2B3A67;
+  --color-secondary: #E4572E;
+  --color-background: #FCFBF8;
+  --color-text: #161616;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
